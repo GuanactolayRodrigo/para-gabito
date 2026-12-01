@@ -6,7 +6,7 @@ Una sorpresa para Gabito, hecha con HTML, CSS y JavaScript, sin dependencias ni 
 Abrí index.html en el navegador y recorré la historia. Probá las tres respuestas; ninguna se envía ni se guarda. La página no incluye rastreo. Revisá los textos, fotos, permisos y música con la persona que prepara la sorpresa. El proyecto todavía no está publicado.
 
 ## Personalización
-- Fotos: guardá tus fotos revisadas en assets/imagenes/ y editá las cuatro entradas de photos en js/script.js, por ejemplo src:"./assets/imagenes/mate.jpg". Ajustá descripciones y epígrafes. Evitá fotos sensibles y eliminá metadatos de ubicación antes de publicar.
+- Fotos y videos: la galería usa los archivos de fotos-videos, en el orden de mediaFiles en js/script.js. Para agregar otros, copiá el archivo a esa carpeta y agregá su nombre exacto a la lista. Los videos MP4/WebM se reproducen con controles; las fotos se pueden ampliar y deslizar. Evitá fotos sensibles y eliminá metadatos de ubicación antes de publicar.
 - Texto: editá index.html (historia y carta) y js/script.js (mensajes de respuesta).
 - Música: la opción está desactivada por defecto. Si tenés un archivo de supernatural de Ariana Grande con autorización para distribuirlo públicamente en una web, colocá el archivo en assets/musica/ y configurá authorizedAudio en js/script.js. La música intenta arrancar después del primer toque; se puede pausar. Alternativamente, desde el servicio musical oficial elegí la canción y usá su opción Compartir > Insertar (si está disponible); insertá el código oficial en la página. La reproducción dependerá del servicio, su disponibilidad y los permisos del visitante. No descargues ni copies audios sin autorización.
 
